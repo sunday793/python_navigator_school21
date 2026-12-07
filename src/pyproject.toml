@@ -1,0 +1,12 @@
+[project]
+name = "s21-graph-project"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["src"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 79
+target-version = "py310"
